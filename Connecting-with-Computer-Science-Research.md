@@ -1,0 +1,3 @@
+Computer science research can be connected to Snake through machine learning and artificial intelligence (AI). An example of this is in the GIF below, in which a computer learned how to play a perfect game of Snake. Computer science research can also be used to add new features to the game. For example, the fruit could move away from the snake based off of its moving algorithms. Because this is a more basic usage for AI, as well as the fact that it is a game that is not as mathematically involved (compared to something like Chess), it is more likely that students would find this more interesting compared to, for example, a technology company.
+
+![Computer playing a perfect game of Snake](https://i.imgur.com/dAtcCfH.gif)

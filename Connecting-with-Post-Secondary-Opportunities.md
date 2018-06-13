@@ -1,0 +1,3 @@
+Snake could spur on more learning of computer science, especially for students or children who are interested in developing a game of their own. As well, with the [flexible and creative nature of code](https://github.com/Vinaymeldrum/Snake-Game/tree/master/Contributor%20Examples), anyone can modify the functions, which could lead to additional learning.
+
+In our [presentation](https://github.com/Vinaymeldrum/Snake-Game/tree/master/Presentation), we discussed about two new computer science concepts: Classes and ArrayLists. These concepts could be useful for more advanced programming in the future, such as in the ICS4U course or in the workfield.

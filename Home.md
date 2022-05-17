@@ -9,5 +9,5 @@ We chose Snake for our Coding Challenge because it has been one of our favorite 
 
 We hope you enjoy this! :)
 
-Jared Halls, Michael Lam, Vinay Meldrum  
+Jared Halls, Michael Lam, Vinay M
 ICS3U
